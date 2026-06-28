@@ -1,0 +1,8 @@
+# Dependencies (regenerate with: npm install)
+/node_modules
+
+# Environment variables — NEVER commit this file (contains API key!)
+.env
+
+# Auto-generated lock file
+package-lock.json
