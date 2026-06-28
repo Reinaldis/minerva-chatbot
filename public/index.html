@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MINERVA - Mining Intelligence Chatbot</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="header-icon">⛏️</div>
+      <h1>MINERVA</h1>
+      <p class="subtitle">Mining Intelligence Virtual Research Assistant</p>
+      <p class="powered-by">Powered by Google Gemini AI</p>
+    </div>
+
+    <!-- Chat Box -->
+    <div id="chat-box" class="chat-box">
+      <!-- Welcome message displayed on load -->
+      <div class="message bot welcome-message">
+        <strong>Halo! Saya MINERVA 👋</strong><br><br>
+        Saya adalah asisten AI khusus industri pertambangan dan energi Indonesia.
+        Saya dapat membantu Anda dengan:<br><br>
+        ⚫ <strong>Komoditas</strong> — HBA batubara, harga nikel, emas, ICI<br>
+        📋 <strong>Regulasi</strong> — IUPK, gross split, royalti, Kepmen ESDM<br>
+        💰 <strong>Investasi</strong> — WACC, NPV, IRR, feasibility study<br>
+        📊 <strong>Pasar &amp; Strategi</strong> — analisis emiten tambang IDX<br><br>
+        Silakan ajukan pertanyaan Anda!
+      </div>
+    </div>
+
+    <!-- Quick suggestion chips -->
+    <div class="suggestions">
+      <button class="suggestion-chip" onclick="sendSuggestion(this)">Apa itu HBA batubara?</button>
+      <button class="suggestion-chip" onclick="sendSuggestion(this)">Perbedaan PKP2B vs IUPK</button>
+      <button class="suggestion-chip" onclick="sendSuggestion(this)">Cara hitung WACC tambang</button>
+    </div>
+
+    <!-- Chat Input Form -->
+    <form id="chat-form">
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Tanya tentang komoditas, regulasi, atau investasi tambang..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="send-btn">Kirim</button>
+    </form>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
